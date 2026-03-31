@@ -1,0 +1,130 @@
+Below is a **Notion‑importable Toggle List format** covering **all CLR flashcard questions**.
+
+✅ You can **copy–paste this directly into Notion**  
+✅ Each question becomes a **toggle**, answer hidden inside  
+✅ Clean, interview‑revision friendly
+
+***
+
+## 🧩 .NET Core Runtime (CLR) – Flashcards (Toggle Format)
+
+### ▶ What is the .NET Core Runtime (CLR)?
+
+The CLR (called **CoreCLR** in .NET Core) is the execution engine of .NET that runs managed code by converting IL to native code, managing memory, handling exceptions, and enforcing type safety.
+
+***
+
+### ▶ What is CoreCLR? How is it related to CLR?
+
+CoreCLR is the **cross‑platform, modular implementation of CLR** used in .NET Core and modern .NET (5+).
+
+***
+
+### ▶ What problem does the CLR solve?
+
+CLR abstracts OS and hardware differences and provides a **safe, managed, and optimized execution environment** for .NET applications.
+
+***
+
+### ▶ What is IL (Intermediate Language)?
+
+IL is CPU‑independent bytecode produced by the compiler, which the CLR converts into native machine code at runtime.
+
+***
+
+### ▶ What is JIT compilation in CLR?
+
+JIT (Just‑In‑Time) compilation converts IL into native machine code **method by method**, when each method is executed for the first time.
+
+***
+
+### ▶ Which JIT compiler is used by .NET Core?
+
+.NET Core uses **RyuJIT**, a high‑performance JIT compiler optimized for modern CPU architectures.
+
+***
+
+### ▶ How does CLR manage memory?
+
+CLR provides **automatic memory management** using a **Garbage Collector (GC)** that allocates objects on the managed heap and frees unused memory.
+
+***
+
+### ▶ What is Generational Garbage Collection?
+
+Objects are grouped into **Gen 0, Gen 1, and Gen 2** based on their lifetime, improving performance by collecting short‑lived objects more frequently.
+
+***
+
+### ▶ What is type safety in CLR?
+
+Type safety ensures that code accesses only valid memory locations and uses objects according to their declared types, preventing memory corruption.
+
+***
+
+### ▶ What are CTS and CLS?
+
+*   **CTS (Common Type System):** Defines how types are represented and used at runtime
+*   **CLS (Common Language Specification):** Rules that ensure cross‑language interoperability in .NET
+
+***
+
+### ▶ How does CLR handle exceptions?
+
+CLR manages structured exception handling, stack unwinding, and ensures consistent exception behavior across all .NET languages.
+
+***
+
+### ▶ What role does CLR play in threading and async code?
+
+CLR manages the **thread pool and synchronization primitives**, enabling `Task`, `async/await`, and parallel execution.
+
+***
+
+### ▶ How does assembly loading work in .NET Core?
+
+CLR loads assemblies using app‑local dependencies defined in `.deps.json` and `.runtimeconfig.json`, without relying on the Global Assembly Cache (GAC).
+
+***
+
+### ▶ Is Code Access Security (CAS) used in .NET Core?
+
+No. .NET Core removed CAS and relies instead on **OS‑level security, containerization, and process isolation**.
+
+***
+
+### ▶ How is CoreCLR different from .NET Framework CLR?
+
+CoreCLR is **cross‑platform, modular, app‑local deployable, faster, and open‑source**, unlike the Windows‑only .NET Framework CLR.
+
+***
+
+### ▶ What is the difference between CLR and BCL?
+
+*   **CLR:** Executes and manages code
+*   **BCL:** Provides base libraries (`System.*`, collections, IO, etc.)
+
+***
+
+### ▶ Explain CLR in one sentence (interview favorite)
+
+CLR is the runtime engine that executes .NET code by JIT‑compiling IL to native code while managing memory, threading, type safety, and exceptions.
+
+***
+
+## ✅ How to Use This in Notion
+
+1.  Paste directly into a Notion page
+2.  Highlight → **Turn into Toggle List** (if needed)
+3.  Use one toggle per revision session or interview mock
+
+***
+
+If you want next:
+
+*   ✅ **Advanced CLR toggles** (GC modes, Tiered JIT, AOT)
+*   ✅ **CLR vs JVM toggle comparison**
+*   ✅ **.NET runtime + Hosting model flashcards**
+*   ✅ **Entire .NET interview Notion template**
+
+Just tell me what to build next.
